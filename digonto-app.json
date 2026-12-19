@@ -1,0 +1,37 @@
+{
+  "slug": "digonto-vpn",
+  "name": "Digonto VPN",
+  "version": "1.0.0",
+  "comment": "Your own private VPN (WireGuard) to your home server and devices",
+  "entry": "digonto_vpn.py",
+  "files": [
+    "digonto_vpn.py",
+    "digonto_ui.py",
+    "digonto_frame.py",
+    "vpnkit",
+    "assets",
+    "requirements.txt",
+    "README.txt"
+  ],
+  "requirements": "requirements.txt",
+  "check": "import PySide6.QtWidgets; import vpnkit.core",
+  "needs_tk": false,
+  "apt": [
+    "libxcb-cursor0",
+    "network-manager",
+    "wireguard-tools",
+    "openssh-client"
+  ],
+  "macos_min": 11,
+  "categories": "Network;Security;",
+  "keywords": "vpn;wireguard;private;network;tunnel;",
+  "wm_class": "digonto-vpn",
+  "mime": [],
+  "legacy": {
+    "linux": [],
+    "darwin": [],
+    "windows": []
+  },
+  "extensions": [],
+  "uti": []
+}
