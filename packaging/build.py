@@ -292,7 +292,9 @@ def build_dmg(apps, slugs, pkg, frozen, outdir):
     pl.update({"CFBundleName": main["name"], "CFBundleDisplayName": main["name"],
                "CFBundleShortVersionString": main["version"], "CFBundleVersion": main["version"],
                "LSMinimumSystemVersion": str(main.get("macos_min", 11)), "NSHighResolutionCapable": True,
-               "NSHumanReadableCopyright": "Digonto - digonto.dev - AGPL-3.0"})
+               "NSHumanReadableCopyright": "Digonto - digonto.dev - AGPL-3.0",
+               # macOS 15+: without this the app may be silently blocked from home-network addresses (192.168.x.x)
+               "NSLocalNetworkUsageDescription": main["name"] + " connects to your own devices and servers on your home network."})
     docs, utis = [], []
     for s in slugs if len(slugs) == 1 else [pkg]:
         a = apps[s]
