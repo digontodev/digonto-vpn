@@ -1,7 +1,7 @@
 {
   "slug": "digonto-vpn",
   "name": "Digonto VPN",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "comment": "Your own private VPN (WireGuard) to your home server and devices",
   "entry": "digonto_vpn.py",
   "files": [
